@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+$color:#FFFFFF;
+$btn-back:#ffb835;
+body{
+    background-image: url(Back.png);
+    background-size: cover;
+    height: 100vh
+}
+.content{
+    height: 500px;
+    padding: 20px;
+    background: transparent;
+    width: 25%;
+    margin: 50px auto;
+    border: 2px solid $color;
+    border-radius: 32px;
+    position: relative;
+    .icon-image{
+        position: absolute;
+        left: 50%;
+        top: -35px;
+        transform: translatex(-50%);
+        img{
+            width: 70px;
+            height: 70px;
+        }
+    }
+    h1{
+        color: $color;
+        font-family: system-ui;
+        text-align: center;
+        margin-top: 80px;
+
+    }
+    .inputs{
+        height: 300px;
+        margin: 10px auto;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        input{
+            display: inline-block;
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            border: none;
+            border-bottom: 2px solid $color;
+            border-radius: 10px;
+            background: transparent;
+            &::placeholder{
+                color: #1f1e1e;
+                font-family: serif;
+                font-size: larger;
+            }
+            &:focus{
+                outline: none;
+            }
+        }
+        .label-1{
+            position: relative;
+            left: -120px;
+            top: 15px;
+            font-family: 'apple-system';
+            color: $color;
+            font-size: 1.05rem;
+            font-weight: bold;
+
+        }
+        .label-2{
+            position: relative;
+            top: 15px;
+            left: -120px;
+            font-family: 'apple-system';
+            color: $color;
+            font-size: 1.05rem;
+            font-weight: bold;
+        } 
+        button{
+            width: 85%;
+            margin: 15px auto;
+            padding: 15px 5px;
+            border: none;
+            border-radius: 20px;
+            background: $btn-back;
+            color: $color;
+            font-weight: bold;
+            font-family: sans-serif;
+            cursor: pointer;
+            &:hover{
+                background: #f0a71e;
+                letter-spacing: 1px;
+                transition: 0.5s;
+            }
+    
+        }    
+        p{
+            margin: 5px auto;
+            a{
+                color: $color;
+            }
+        }   
+    }
+}

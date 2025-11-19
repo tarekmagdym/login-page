@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url(Back.png);
+  background-size: cover;
+  height: 100vh;
+}
+
+.content {
+  height: 500px;
+  padding: 20px;
+  background: transparent;
+  width: 25%;
+  margin: 50px auto;
+  border: 2px solid #FFFFFF;
+  border-radius: 32px;
+  position: relative;
+}
+.content .icon-image {
+  position: absolute;
+  left: 50%;
+  top: -35px;
+  transform: translatex(-50%);
+}
+.content .icon-image img {
+  width: 70px;
+  height: 70px;
+}
+.content h1 {
+  color: #FFFFFF;
+  font-family: system-ui;
+  text-align: center;
+  margin-top: 80px;
+}
+.content .inputs {
+  height: 300px;
+  margin: 10px auto;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.content .inputs input {
+  display: inline-block;
+  width: 80%;
+  padding: 10px;
+  margin: 20px auto;
+  border: none;
+  border-bottom: 2px solid #FFFFFF;
+  border-radius: 10px;
+  background: transparent;
+}
+.content .inputs input::-moz-placeholder {
+  color: #1f1e1e;
+  font-family: serif;
+  font-size: larger;
+}
+.content .inputs input::placeholder {
+  color: #1f1e1e;
+  font-family: serif;
+  font-size: larger;
+}
+.content .inputs input:focus {
+  outline: none;
+}
+.content .inputs .label-1 {
+  position: relative;
+  left: -120px;
+  top: 15px;
+  font-family: "apple-system";
+  color: #FFFFFF;
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+.content .inputs .label-2 {
+  position: relative;
+  top: 15px;
+  left: -120px;
+  font-family: "apple-system";
+  color: #FFFFFF;
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+.content .inputs button {
+  width: 85%;
+  margin: 15px auto;
+  padding: 15px 5px;
+  border: none;
+  border-radius: 20px;
+  background: #ffb835;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-family: sans-serif;
+  cursor: pointer;
+}
+.content .inputs button:hover {
+  background: #f0a71e;
+  letter-spacing: 1px;
+  transition: 0.5s;
+}
+.content .inputs p {
+  margin: 5px auto;
+}
+.content .inputs p a {
+  color: #FFFFFF;
+}/*# sourceMappingURL=style.css.map */
